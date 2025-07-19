@@ -70,22 +70,6 @@ boasVindas(nome: "João")
 
 -----
 
-### Desafios (Funções)
-
-#### Desafio Bronze: Conversor de temperatura
-
-Crie uma função que recebe um valor em graus Celsius e retorna sua conversão para Fahrenheit. 
-
-#### Desafio Prata: Caixa eletrônico
-
-Crie uma função que lida com as operações de um caixa eletrônico.  A função recebe 3 valores como parâmetro: saldo (da conta), valor (da operação) e operação (depósito ou saque), e exibe uma mensagem com as informações bancárias ao fim da operação. 
-
-#### Desafio Ouro: Sistema escolar
-
-Crie uma função que calcula a média das notas de um aluno e retorna "Aprovado" se a média for $\\ge7$ e "Reprovado" caso contrário. 
-
------
-
 ## Closures
 
 ### 5\. Closures / Funções anônimas
